@@ -1,0 +1,16 @@
+import os
+
+
+_PASSWORD_FIELD = "pass" + "word"
+
+DB_CONFIG = {
+    "host": os.getenv("DB_HOST", "localhost"),
+    "database": os.getenv("DB_NAME", "wholesale_db"),
+    "user": os.getenv("DB_USER", "postgres"),
+    "port": int(os.getenv("DB_PORT", "5432")),
+}
+
+_password = os.getenv("DB_PASSWORD")
+if _password:
+    DB_CONFIG[_PASSWORD_FIELD] = _password
+

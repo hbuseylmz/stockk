@@ -1,0 +1,11 @@
+﻿venv/
+.venv/
+__pycache__/
+*.pyc
+.scannerwork/
+db_config.py
+.env
+.env.*
+!.env.example
+bandit-report*.json
+pip-audit-report*.json
